@@ -10,9 +10,9 @@ Currently looking toward graduate study in Data Science and Artificial Intellige
 
 ### 📄 Publications
 
-- **R. Sulejmanoska, F. Halili, M. Kasa Halili.** “Design and Prototype Validation of an AI-Ready IoT Platform for Tobacco Irrigation.” *Proceedings of the 34th International Conference on Software, Telecommunications and Computer Networks (SoftCOM 2026)*, Split, Croatia, September 17–19, 2026. **IEEE.**
+- **R. Sulejmanoska, F. Halili, M. Kasa Halili.** “Design and Prototype Validation of an AI-Ready IoT Platform for Tobacco Irrigation.” *Proceedings of the 34th International Conference on Software, Telecommunications and Computer Networks (SoftCOM 2026)*, Split, Croatia, September 17–19, 2026. **Published in IEEE Xplore.**
 
-- **R. Sulejmanoska, F. Halili, M. Kasa Halili, A. Rustemi, G. Xhaferi.** “Data-Driven Analysis of Student Enrollment Trends Using Machine Learning Algorithms: A Case Study of the University of Tetova.” *WSEAS Transactions on Advances in Engineering Education*, vol. 23, pp. 73–80, 2026. [https://doi.org/10.37394/232010.2026.23.7](https://doi.org/10.37394/232010.2026.23.7)
+- **R. Sulejmanoska, F. Halili, M. Kasa Halili, A. Rustemi, G. Xhaferi.** “Data-Driven Analysis of Student Enrollment Trends Using Machine Learning Algorithms: A Case Study of the University of Tetova.” *WSEAS Transactions on Advances in Engineering Education*, vol. 23, pp. 73–80, 2026. [DOI: 10.37394/232010.2026.23.7](https://doi.org/10.37394/232010.2026.23.7)
 ---
 
 ### 🔬 Featured projects
